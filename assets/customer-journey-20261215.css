@@ -1,0 +1,23 @@
+/* Consistent customer journey across the main Beard Logistics pages. */
+.bl-shared-header .nav{position:relative;gap:18px}
+.bl-shared-header .links{gap:14px;flex-wrap:wrap}
+.bl-shared-header .links>a{white-space:nowrap}
+.bl-shared-header .links .btn{padding:11px 15px}
+.bl-shared-header a:focus-visible,.bl-shared-header button:focus-visible,.bl-quote-start a:focus-visible,.bl-proof a:focus-visible,.bl-council-details summary:focus-visible{outline:3px solid #d23b43;outline-offset:4px}
+@media(max-width:1250px){.bl-shared-header .mobile-toggle{display:block}.bl-shared-header .links{display:none;position:absolute;left:0;right:0;top:100%;background:#07090c;padding:20px 28px;flex-direction:column;align-items:flex-start;max-height:70vh;overflow-y:auto;border-bottom:1px solid #28343d}.bl-shared-header .links.open{display:flex}}
+.bl-quote-start{background:#f4f6f8;color:#101820;border-bottom:1px solid #dce2e6;padding:36px 28px}
+.bl-quote-inner{max-width:var(--max,1240px);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.bl-quote-start h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.035em;margin:0 0 10px;line-height:1.1}
+.bl-quote-start h3{font-size:20px;margin:0 0 12px}
+.bl-quote-start p{font-size:16px;line-height:1.55;margin:0 0 14px}
+.bl-quote-start .bl-quote-links{margin:16px 0 6px;overflow-wrap:anywhere}.bl-quote-start .bl-quote-links a,.bl-proof a{color:#a8161e;text-decoration:underline;font-weight:700}
+.bl-quote-start .bl-quote-note{font-size:14px;margin:0;color:#44515c}
+.bl-quote-checklist{background:#fff;padding:24px;border:1px solid #dce2e6;border-top:4px solid #b71b23}
+.bl-quote-checklist ul{padding-left:20px;line-height:1.6;margin:0 0 12px}.bl-quote-checklist p{margin:0;color:#44515c;font-size:14px}
+.bl-proof{background:#fff;color:#101820;padding:18px 28px;border-bottom:1px solid #dce2e6}
+.bl-proof-inner{max-width:var(--max,1240px);margin:auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:14px}
+.bl-proof ul{list-style:none;display:flex;flex-wrap:wrap;gap:9px 18px;padding:0;margin:0;font-weight:750}.bl-proof li:before{content:"✓ ";color:#a8161e}
+.bl-footer-contact a{color:#e1e8ee;text-decoration:underline;overflow-wrap:anywhere}
+.bl-council-details summary{cursor:pointer;font-weight:800;padding:14px 0;color:inherit}.bl-council-details[open] summary{margin-bottom:12px}
+#quote-form{scroll-margin-top:100px}
+@media(max-width:740px){.bl-quote-inner{grid-template-columns:1fr;gap:18px}.bl-quote-start,.bl-proof{padding-left:20px;padding-right:20px}.bl-quote-checklist{padding:18px}.bl-proof-inner{align-items:flex-start;flex-direction:column}}
